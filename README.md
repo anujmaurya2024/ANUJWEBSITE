@@ -1,16 +1,37 @@
-# React + Vite
+# Anuj Maurya — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal developer portfolio built with React, featuring an introduction, experience, services, résumé and contact sections.
 
-Currently, two official plugins are available:
+## Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+React 19, Vite 8, Tailwind CSS 4, Framer Motion, AOS and EmailJS browser SDK.
 
-## React Compiler
+## Local development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone https://github.com/anujmaurya2024/ANUJWEBSITE.git
+cd ANUJWEBSITE
+```
 
-## Expanding the ESLint configuration
+```bash
+npm ci
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Use the Node.js version supported by Vite 8. Open the URL printed in the terminal.
+
+## Build and checks
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## Project structure
+
+- `src/App.jsx` — composition of portfolio sections
+- `src/components/` — preloader, navigation, hero, about, services, experience, résumé, contact and footer
+- `public/` — static resources
+
+Review the contact component configuration before deploying; never place private credentials in frontend code. Build output is in `dist/`.
